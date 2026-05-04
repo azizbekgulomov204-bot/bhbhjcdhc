@@ -1,0 +1,71 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #111;
+}
+
+/* Soat */
+.clock {
+    position: relative;
+    width: 250px;
+    height: 250px;
+    border: 8px solid white;
+    border-radius: 50%;
+}
+
+/* Strelkalar */
+.hand {
+    position: absolute;
+    bottom: 50%;
+    left: 50%;
+    transform-origin: bottom;
+    transform: translateX(-50%);
+}
+
+/* Soat strelkasi */
+.hour {
+    width: 6px;
+    height: 60px;
+    background: white;
+    animation: rotate 60s linear infinite;
+}
+
+/* Minut strelkasi */
+.minute {
+    width: 4px;
+    height: 85px;
+    background: lightgray;
+    animation: rotate 30s linear infinite;
+}
+
+/* Sekund strelkasi */
+.second {
+    width: 2px;
+    height: 100px;
+    background: red;
+    animation: rotate 10s linear infinite;
+}
+
+/* Markaz */
+.center {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: white;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Aylanish */
+@keyframes rotate {
+    from {
+        transform: translateX(-50%) rotate(0deg);
+    }
+    to {
+        transform: translateX(-50%) rotate(360deg);
+    }
+}
